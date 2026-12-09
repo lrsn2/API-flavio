@@ -1,0 +1,15 @@
+{
+  "name": "Painel de Gestão de Eventos",
+  "short_name": "Eventos",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#D8B4FE",
+  "theme_color": "#7E22CE",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2693/2693507.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
